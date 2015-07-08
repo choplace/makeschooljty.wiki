@@ -2,6 +2,7 @@ Welcome to the makeschooljty wiki!
 
 #Objective
 JTY is an app that encourages people to express thanks to friends and family in a meaningful way.
+"It's a mobile thanking platform that helps people to be happy by encouraging them to do good things in life."
 
 #Audience
 This is where you explain what kind of people your app is targeting. What age range, interests, background, etc... characterize the users you expect? How much time and disposable income does this audience have? In what circumstances during the day will they use your app?
