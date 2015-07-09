@@ -29,3 +29,8 @@ Most people who write regular or gratitude journals do it on paper or on simple 
 ##Data Models
 
 #MVP Milestones
+Week 5:
+-Add Facebook Login
+-Write basic instructions for new users
+-Add basic instructions to display first time app is launched
+-Test with 5 new users
