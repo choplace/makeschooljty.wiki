@@ -1,17 +1,17 @@
 Welcome to the makeschooljty wiki!
 
 #Objective
-JTY is an app that encourages people to express thanks to friends and family in a meaningful way.
-"It's a mobile thanking platform that helps people to be happy by encouraging them to do good things in life."
+JTY is an app that encourages people to express thanks to friends and family in a meaningful way. Not only will you re-discover your positive self, you’ll connect and strengthen your relationships with others only through positive interactions.
 
 #Audience
-This is where you explain what kind of people your app is targeting. What age range, interests, background, etc... characterize the users you expect? How much time and disposable income does this audience have? In what circumstances during the day will they use your app?
+Generally, anyone who are tired of flood of irrelevant and negative contents on social media.
 1. People who already write gratitude journal.
-2. Spiritual folks who believe in 
+2. Spiritual folks who seek for happiness within.
 
 #Experience
-Start by describing, almost like you are telling a story, how a typical user will interact with your app. Why will they choose to open it, what will they do when it is open, what is the benefit or outcome of using it, and what should they feel when using it?
-
+Most people who write regular or gratitude journals do it on paper or on simple digital document. The current method doesn't give them analysis on their activities. JTY provides statistics on their activities: who they sent the most/least thank you's, from whom they received the most/least thank you's, and about what they're being thanked for.
+- Analysis will provide a new reflection of their lives only through positive activities.
+- A positive place where people only praise others, whose posts won't be buried by flood of irrelevant posts.
 
 #Technical
 ##External Services
