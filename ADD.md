@@ -33,3 +33,6 @@ Week 1:
 - Map out all the UIs in the storyboard
 - Add Facebook Login
 - Add Tw
+
+Week 4:
+- Push Notification
