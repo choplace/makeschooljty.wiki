@@ -34,11 +34,12 @@ Week 1:
 - Add Facebook Login
 
 Week 2:
+- Phone regisration/authentication
 - Friend Management (implement follow)
 - Feed
-- Post
 
 Week 3:
+- Post
 - Profile
 - Hamburger Menu
 
