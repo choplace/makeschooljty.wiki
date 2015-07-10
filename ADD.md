@@ -32,7 +32,18 @@ Most people who write regular or gratitude journals do it on paper or on simple 
 Week 1:
 - Map out all the UIs in the storyboard
 - Add Facebook Login
-- Add Tw
+
+Week 2:
+- Friend Management (implement follow)
+- Feed
+- Post
+
+Week 3:
+- Profile
+- Hamburger Menu
 
 Week 4:
 - Push Notification
+
+Week 5:
+- Card API
