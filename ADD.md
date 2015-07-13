@@ -31,19 +31,20 @@ Most people who write regular or gratitude journals do it on paper or on simple 
 #MVP Milestones
 Week 1:
 - Map out all the UIs in the storyboard
-- Add Facebook Login
+- Integrate Obj-C API code
 
 Week 2:
-- Phone regisration/authentication
+- Add Facebook Login
+- Phone registration/authentication
 - Friend Management (implement follow)
-- Feed
 
 Week 3:
+- Feed
 - Post
 - Profile
-- Hamburger Menu
 
 Week 4:
+- Hamburger Menu
 - Push Notification
 
 Week 5:
